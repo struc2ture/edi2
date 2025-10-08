@@ -1,0 +1,6 @@
+CompileFlags:
+    Add: [
+        "-isystem/Stuff/Dev/SharedLib/SDL/SDL3-3.2.24/include"
+    ]
+Diagnostics:
+    UnusedIncludes: None
