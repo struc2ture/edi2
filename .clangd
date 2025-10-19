@@ -1,6 +1,7 @@
 CompileFlags:
     Add: [
-        "-isystem/Stuff/Dev/SharedLib/SDL/SDL3-3.2.24/include"
+        "-isystem/Stuff/Dev/SharedLib/SDL/SDL3-3.2.24/include",
+        "-isystem/Stuff/Dev/SharedLib/glad/include"
     ]
 Diagnostics:
     UnusedIncludes: None
